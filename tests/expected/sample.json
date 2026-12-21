@@ -1,0 +1,1078 @@
+{
+  "doc": {
+    "plan-of-action-and-milestones": {
+      "uuid": "uuid-1",
+      "metadata": {
+        "title": "Sample POA&M",
+        "last-modified": "2026-10-20T12:00:00Z",
+        "version": "1.0",
+        "oscal-version": "1.2.3",
+        "props": [
+          {
+            "name": "system-name",
+            "value": "Sample",
+            "ns": "https://github.com/djctwo/oscal-workbench/ns"
+          },
+          {
+            "name": "generated-by",
+            "value": "OSCAL Workbench 0.1.0",
+            "ns": "https://github.com/djctwo/oscal-workbench/ns"
+          }
+        ],
+        "parties": [
+          {
+            "uuid": "uuid-2",
+            "type": "organization",
+            "name": "Example Org"
+          }
+        ]
+      },
+      "system-id": {
+        "identifier-type": "https://github.com/djctwo/oscal-workbench/ns/system-id",
+        "id": "99999"
+      },
+      "observations": [
+        {
+          "uuid": "uuid-3",
+          "title": "Plugin 12345; Plugin 23456",
+          "description": "Operating system patches older than 30 days on two application servers.",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "ACAS scan 2026-10-01",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "security-checks",
+              "value": "Plugin 12345; Plugin 23456",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "APP01, APP02",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-10-20T12:00:00Z",
+          "remarks": "The source gives no collection date. \"collected\" is the time this file was generated."
+        },
+        {
+          "uuid": "uuid-4",
+          "title": "V-220000",
+          "description": "Shared administrator account used on the database tier.",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "Annual security control assessment",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "security-checks",
+              "value": "V-220000",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "DB01",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "EXAMINE"
+          ],
+          "collected": "2026-10-20T12:00:00Z",
+          "remarks": "The source gives no collection date. \"collected\" is the time this file was generated."
+        },
+        {
+          "uuid": "uuid-5",
+          "title": "STIG review (Evaluate-STIG)",
+          "description": "Audit logs not forwarded to the central collector.",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "STIG review (Evaluate-STIG)",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "All hosts",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-10-20T12:00:00Z",
+          "remarks": "The source gives no collection date. \"collected\" is the time this file was generated."
+        },
+        {
+          "uuid": "uuid-6",
+          "title": "V-220001",
+          "description": "Banner text missing on network switches.",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "STIG review",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "security-checks",
+              "value": "V-220001",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "SW01-SW04",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-10-20T12:00:00Z",
+          "remarks": "The source gives no collection date. \"collected\" is the time this file was generated."
+        },
+        {
+          "uuid": "uuid-7",
+          "title": "Self-assessment",
+          "description": "Backup restoration has not been tested this year.",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "Self-assessment",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "File server",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "EXAMINE"
+          ],
+          "collected": "2026-10-20T12:00:00Z",
+          "remarks": "The source gives no collection date. \"collected\" is the time this file was generated."
+        },
+        {
+          "uuid": "uuid-8",
+          "title": "Plugin 34567",
+          "description": "Legacy application requires TLS 1.0.",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "ACAS scan",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "security-checks",
+              "value": "Plugin 34567",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "APP03",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-10-20T12:00:00Z",
+          "remarks": "The source gives no collection date. \"collected\" is the time this file was generated."
+        }
+      ],
+      "risks": [
+        {
+          "uuid": "uuid-9",
+          "title": "Operating system patches older than 30 days on two application servers.",
+          "description": "Operating system patches older than 30 days on two application servers.",
+          "statement": "Impact not documented in the source POA&M.",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "CAT II",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "remediating",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-10",
+              "description": "Servers sit behind the enclave firewall; no internet exposure."
+            }
+          ],
+          "deadline": "2026-12-31T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-11",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "Remediation plan as tracked in the source POA&M milestones.",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "Admin labor 8 hrs",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-12",
+                  "type": "milestone",
+                  "title": "Milestone 1: Test patches in staging. Completion Date: 11/15/2026",
+                  "description": "Milestone 1: Test patches in staging. Completion Date: 11/15/2026",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-11-15T00:00:00Z"
+                    }
+                  }
+                },
+                {
+                  "uuid": "uuid-13",
+                  "type": "milestone",
+                  "title": "Milestone 2: Deploy to production. Completion Date: 12/31/2026",
+                  "description": "Milestone 2: Deploy to production. Completion Date: 12/31/2026",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-12-31T00:00:00Z"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-14",
+          "title": "Shared administrator account used on the database tier.",
+          "description": "Shared administrator account used on the database tier.",
+          "statement": "Impact not documented in the source POA&M.",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "CAT I",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "High",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "High",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "open",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-15",
+              "description": "Shared account password rotated monthly and vaulted."
+            }
+          ],
+          "deadline": "2027-01-31T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-16",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "Remediation plan as tracked in the source POA&M milestones.",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "None",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-17",
+                  "type": "milestone",
+                  "title": "Milestone 1: Create named admin accounts - 2026-12-01",
+                  "description": "Milestone 1: Create named admin accounts - 2026-12-01",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-12-01T00:00:00Z"
+                    }
+                  }
+                },
+                {
+                  "uuid": "uuid-18",
+                  "type": "milestone",
+                  "title": "Milestone 2: Disable shared account - 2027-01-31",
+                  "description": "Milestone 2: Disable shared account - 2027-01-31",
+                  "timing": {
+                    "on-date": {
+                      "date": "2027-01-31T00:00:00Z"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-19",
+          "title": "Audit logs not forwarded to the central collector.",
+          "description": "Audit logs not forwarded to the central collector.",
+          "statement": "Impact not documented in the source POA&M.",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "CAT II",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "remediating",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-20",
+              "description": "Local logs retained 90 days."
+            }
+          ],
+          "deadline": "2027-03-15T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-21",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "Remediation plan as tracked in the source POA&M milestones.",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "SIEM license",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-22",
+                  "type": "milestone",
+                  "title": "Configure forwarding on all hosts by 15-Mar-2027",
+                  "description": "Configure forwarding on all hosts by 15-Mar-2027",
+                  "timing": {
+                    "on-date": {
+                      "date": "2027-03-15T00:00:00Z"
+                    }
+                  }
+                }
+              ],
+              "remarks": "Milestone changes: Extended once: collector migration"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-5"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-23",
+          "title": "Banner text missing on network switches.",
+          "description": "Banner text missing on network switches.",
+          "statement": "Impact not documented in the source POA&M.",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "CAT III",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "closed",
+          "deadline": "2026-10-01T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-24",
+              "lifecycle": "completed",
+              "title": "Remediation plan",
+              "description": "Remediation plan as tracked in the source POA&M milestones.",
+              "tasks": [
+                {
+                  "uuid": "uuid-25",
+                  "type": "milestone",
+                  "title": "Scheduled completion",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-10-01T00:00:00Z"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-6"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-26",
+          "title": "Backup restoration has not been tested this year.",
+          "description": "Backup restoration has not been tested this year.",
+          "statement": "Impact not documented in the source POA&M.",
+          "props": [
+            {
+              "name": "severity",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "deviation-approved",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-27",
+              "description": "Backups verified by checksum weekly."
+            }
+          ],
+          "remediations": [
+            {
+              "uuid": "uuid-28",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "Remediation plan as tracked in the source POA&M milestones.",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "4 hrs downtime window",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-29",
+                  "type": "milestone",
+                  "title": "Milestone 1: Schedule restore test",
+                  "description": "Milestone 1: Schedule restore test"
+                }
+              ]
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-7"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-30",
+          "title": "Legacy application requires TLS 1.0.",
+          "description": "Legacy application requires TLS 1.0.",
+          "statement": "Impact not documented in the source POA&M.",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "CAT II",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "Low",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "Moderate",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "remediating",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-31",
+              "description": "Application restricted to internal VLAN."
+            }
+          ],
+          "deadline": "2027-06-30T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-32",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "Remediation plan as tracked in the source POA&M milestones.",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "Vendor upgrade",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-33",
+                  "type": "milestone",
+                  "title": "Milestone 1: Vendor patch available - Mar 1, 2027",
+                  "description": "Milestone 1: Vendor patch available - Mar 1, 2027",
+                  "timing": {
+                    "on-date": {
+                      "date": "2027-03-01T00:00:00Z"
+                    }
+                  }
+                },
+                {
+                  "uuid": "uuid-34",
+                  "type": "milestone",
+                  "title": "Milestone 2: Upgrade complete - Jun 30, 2027",
+                  "description": "Milestone 2: Upgrade complete - Jun 30, 2027",
+                  "timing": {
+                    "on-date": {
+                      "date": "2027-06-30T00:00:00Z"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-8"
+            }
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "uuid": "uuid-35",
+          "title": "SI-2 not satisfied",
+          "description": "Operating system patches older than 30 days on two application servers.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "si-2_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-9"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-36",
+          "title": "AC-2(1) not satisfied",
+          "description": "Shared administrator account used on the database tier.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "ac-2.1_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-14"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-37",
+          "title": "IA-2 not satisfied",
+          "description": "Shared administrator account used on the database tier.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "ia-2_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-14"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-38",
+          "title": "AU-6 not satisfied",
+          "description": "Audit logs not forwarded to the central collector.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "au-6_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-5"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-19"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-39",
+          "title": "AU-12 not satisfied",
+          "description": "Audit logs not forwarded to the central collector.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "au-12_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-5"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-19"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-40",
+          "title": "CP-4 not satisfied",
+          "description": "Backup restoration has not been tested this year.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "cp-4_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-7"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-26"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-41",
+          "title": "CP-9 not satisfied",
+          "description": "Backup restoration has not been tested this year.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "cp-9_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-7"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-26"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-42",
+          "title": "SC-8(1) not satisfied",
+          "description": "Legacy application requires TLS 1.0.",
+          "target": {
+            "type": "objective-id",
+            "target-id": "sc-8.1_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-8"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-30"
+            }
+          ]
+        }
+      ],
+      "poam-items": [
+        {
+          "uuid": "uuid-43",
+          "title": "1001: Operating system patches older than 30 days on two application servers.",
+          "description": "Operating system patches older than 30 days on two application servers.",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "1001",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Ongoing",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "Example Org / ISSO",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "SI-2",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-35"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-9"
+            }
+          ],
+          "remarks": "Change request submitted."
+        },
+        {
+          "uuid": "uuid-44",
+          "title": "1002: Shared administrator account used on the database tier.",
+          "description": "Shared administrator account used on the database tier.",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "1002",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Not Started",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "Example Org / DBA",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "AC-2(1), IA-2",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-36"
+            },
+            {
+              "finding-uuid": "uuid-37"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-14"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-45",
+          "title": "1003: Audit logs not forwarded to the central collector.",
+          "description": "Audit logs not forwarded to the central collector.",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "1003",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Ongoing",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "Example Org / SysAdmin",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "AU-6 ; AU-12",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-38"
+            },
+            {
+              "finding-uuid": "uuid-39"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-5"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-19"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-46",
+          "title": "1004: Banner text missing on network switches.",
+          "description": "Banner text missing on network switches.",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "1004",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Completed",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "Example Org / Network",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "AC-8",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-6"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-23"
+            }
+          ],
+          "remarks": "Closed after re-scan."
+        },
+        {
+          "uuid": "uuid-47",
+          "title": "1005: Backup restoration has not been tested this year.",
+          "description": "Backup restoration has not been tested this year.",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "1005",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Risk Accepted",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-completion-date",
+              "value": "TBD",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "Example Org / ISSO",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "CP-4, CP-9",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-40"
+            },
+            {
+              "finding-uuid": "uuid-41"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-7"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-26"
+            }
+          ],
+          "remarks": "AO accepted risk until next assessment."
+        },
+        {
+          "uuid": "uuid-48",
+          "title": "1006: Legacy application requires TLS 1.0.",
+          "description": "Legacy application requires TLS 1.0.",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "1006",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Ongoing",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "Example Org / App Owner",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "SC-8(1)",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-42"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-8"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-30"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "warnings": [
+    "Skipped, no weakness description: row 13.",
+    "Completion date not readable, so no deadline (the text is kept): \"TBD\" on row 10.",
+    "Milestone with no readable date (the text is kept): row 10."
+  ],
+  "stats": {
+    "rows": 7,
+    "items": 6,
+    "skipped": 1,
+    "controls": 8,
+    "withDueDate": 5,
+    "milestones": 9,
+    "byStatus": {
+      "remediating": 3,
+      "open": 1,
+      "closed": 1,
+      "deviation-approved": 1
+    }
+  }
+}

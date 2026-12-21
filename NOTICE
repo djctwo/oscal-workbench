@@ -1,0 +1,6 @@
+OSCAL Workbench
+Copyright 2026 Douglas Cleary
+
+This product includes a JSON Schema validator generated at build time by Ajv
+(https://ajv.js.org, MIT License) from the NIST OSCAL POA&M JSON schema
+(https://github.com/usnistgov/OSCAL). See THIRD_PARTY_NOTICES.md.

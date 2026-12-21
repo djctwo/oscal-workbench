@@ -1,0 +1,458 @@
+{
+  "doc": {
+    "plan-of-action-and-milestones": {
+      "uuid": "uuid-1",
+      "metadata": {
+        "title": "Sys POA&M",
+        "last-modified": "2026-10-20T12:00:00Z",
+        "version": "2.0",
+        "oscal-version": "1.2.3",
+        "props": [
+          {
+            "name": "system-name",
+            "value": "Sys",
+            "ns": "https://github.com/djctwo/oscal-workbench/ns"
+          },
+          {
+            "name": "generated-by",
+            "value": "OSCAL Workbench 0.1.0",
+            "ns": "https://github.com/djctwo/oscal-workbench/ns"
+          }
+        ],
+        "parties": [
+          {
+            "uuid": "uuid-2",
+            "type": "organization",
+            "name": "Org"
+          }
+        ]
+      },
+      "system-id": {
+        "identifier-type": "https://github.com/djctwo/oscal-workbench/ns/system-id",
+        "id": "42"
+      },
+      "observations": [
+        {
+          "uuid": "uuid-3",
+          "title": "value of checks",
+          "description": "value of weakness",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "ACAS scan",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "security-checks",
+              "value": "value of checks",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "value of devices",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "TEST"
+          ],
+          "collected": "2026-10-01T00:00:00Z"
+        },
+        {
+          "uuid": "uuid-4",
+          "title": "second checks",
+          "description": "second weakness",
+          "props": [
+            {
+              "name": "source-identifying-vulnerability",
+              "value": "Interview",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "security-checks",
+              "value": "second checks",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "devices-affected",
+              "value": "second devices",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "methods": [
+            "INTERVIEW"
+          ],
+          "collected": "2026-10-01T00:00:00Z"
+        }
+      ],
+      "risks": [
+        {
+          "uuid": "uuid-5",
+          "title": "value of weakness",
+          "description": "value of weakness",
+          "statement": "value of impactDescription\n\nThreat: value of threat",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "value of rawSeverity",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "value of severity",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "relevance-of-threat",
+              "value": "value of relevance",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "value of likelihood",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "value of impact",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "residual-risk-level",
+              "value": "value of residualRisk",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "remediating",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-6",
+              "description": "value of mitigations"
+            }
+          ],
+          "deadline": "2026-12-31T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-7",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "value of recommendations",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "value of resources",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-8",
+                  "type": "milestone",
+                  "title": "Milestone 1: first 11/15/2026",
+                  "description": "Milestone 1: first 11/15/2026",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-11-15T00:00:00Z"
+                    }
+                  }
+                },
+                {
+                  "uuid": "uuid-9",
+                  "type": "milestone",
+                  "title": "Milestone 2: second 12/15/2026",
+                  "description": "Milestone 2: second 12/15/2026",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-12-15T00:00:00Z"
+                    }
+                  }
+                }
+              ],
+              "remarks": "Milestone changes: value of milestoneChanges"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-10",
+          "title": "second weakness",
+          "description": "second weakness",
+          "statement": "second impactDescription\n\nThreat: second threat",
+          "props": [
+            {
+              "name": "raw-severity",
+              "value": "second rawSeverity",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "severity",
+              "value": "second severity",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "relevance-of-threat",
+              "value": "second relevance",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "likelihood",
+              "value": "second likelihood",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "impact",
+              "value": "second impact",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "residual-risk-level",
+              "value": "second residualRisk",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "status": "deviation-approved",
+          "mitigating-factors": [
+            {
+              "uuid": "uuid-11",
+              "description": "second mitigations"
+            }
+          ],
+          "deadline": "2026-12-31T00:00:00Z",
+          "remediations": [
+            {
+              "uuid": "uuid-12",
+              "lifecycle": "planned",
+              "title": "Remediation plan",
+              "description": "second recommendations",
+              "props": [
+                {
+                  "name": "resources-required",
+                  "value": "second resources",
+                  "ns": "https://github.com/djctwo/oscal-workbench/ns"
+                }
+              ],
+              "tasks": [
+                {
+                  "uuid": "uuid-13",
+                  "type": "milestone",
+                  "title": "Scheduled completion",
+                  "timing": {
+                    "on-date": {
+                      "date": "2026-12-31T00:00:00Z"
+                    }
+                  }
+                }
+              ],
+              "remarks": "Milestone changes: second milestoneChanges"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ]
+        }
+      ],
+      "findings": [
+        {
+          "uuid": "uuid-14",
+          "title": "AC-2(1) not satisfied",
+          "description": "value of weakness",
+          "target": {
+            "type": "objective-id",
+            "target-id": "ac-2.1_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-5"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-15",
+          "title": "SI-4 not satisfied",
+          "description": "value of weakness",
+          "target": {
+            "type": "objective-id",
+            "target-id": "si-4_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-5"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-16",
+          "title": "AC-2(1) not satisfied",
+          "description": "second weakness",
+          "target": {
+            "type": "objective-id",
+            "target-id": "ac-2.1_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-10"
+            }
+          ]
+        },
+        {
+          "uuid": "uuid-17",
+          "title": "SI-4 not satisfied",
+          "description": "second weakness",
+          "target": {
+            "type": "objective-id",
+            "target-id": "si-4_obj",
+            "status": {
+              "state": "not-satisfied"
+            }
+          },
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-10"
+            }
+          ]
+        }
+      ],
+      "poam-items": [
+        {
+          "uuid": "uuid-18",
+          "title": "value of itemId: value of weakness",
+          "description": "value of weakness",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "value of itemId",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Ongoing",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "value of org",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "AC-2(1), SI-4",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-14"
+            },
+            {
+              "finding-uuid": "uuid-15"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-3"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-5"
+            }
+          ],
+          "remarks": "value of comments"
+        },
+        {
+          "uuid": "uuid-19",
+          "title": "second itemId: second weakness",
+          "description": "second weakness",
+          "props": [
+            {
+              "name": "poam-item-id",
+              "value": "second itemId",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "source-status",
+              "value": "Risk Accepted",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "office-org",
+              "value": "second org",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            },
+            {
+              "name": "control-reference",
+              "value": "AC-2(1), SI-4",
+              "ns": "https://github.com/djctwo/oscal-workbench/ns"
+            }
+          ],
+          "related-findings": [
+            {
+              "finding-uuid": "uuid-16"
+            },
+            {
+              "finding-uuid": "uuid-17"
+            }
+          ],
+          "related-observations": [
+            {
+              "observation-uuid": "uuid-4"
+            }
+          ],
+          "related-risks": [
+            {
+              "risk-uuid": "uuid-10"
+            }
+          ],
+          "remarks": "second comments"
+        }
+      ]
+    }
+  },
+  "stats": {
+    "rows": 2,
+    "items": 2,
+    "skipped": 0,
+    "controls": 4,
+    "withDueDate": 2,
+    "milestones": 3,
+    "byStatus": {
+      "remediating": 1,
+      "deviation-approved": 1
+    }
+  }
+}

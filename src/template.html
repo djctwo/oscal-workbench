@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!--
+/*@@NOTICES@@*/
+-->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- The page makes no network requests: everything it needs is in this file. This policy is a backstop that also blocks fetches, images, outside scripts, forms and WebSockets. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="description" content="Free offline tool: turn a spreadsheet POA&amp;M, such as an eMASS export, into OSCAL checked against the NIST schema. One HTML file, nothing uploaded.">
+<title>OSCAL Workbench: spreadsheet POA&amp;M to OSCAL</title>
+<style>/*@@STYLES@@*/</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <h1 class="brand">OSCAL Workbench<small>v/*@@VERSION@@*/ · OSCAL /*@@OSCAL@@*/</small></h1>
+    <span class="badge" title="Everything the page needs is inside this one file">Works offline · files are never uploaded</span>
+    <span class="spacer"></span>
+    <div class="tabs" role="tablist" aria-label="Tools">
+      <button class="tab" role="tab" id="tab-convert" aria-selected="true" aria-controls="view-convert">Convert POA&amp;M</button>
+      <button class="tab" role="tab" id="tab-view" aria-selected="false" aria-controls="view-view" tabindex="-1">View OSCAL file</button>
+    </div>
+    <button class="icon-btn" id="theme-toggle" title="Switch light / dark">Theme</button>
+  </div>
+</header>
+
+<main>
+  <section class="view" id="view-convert" role="tabpanel" aria-labelledby="tab-convert">
+    <p class="lede">Turn a spreadsheet POA&amp;M (for example an eMASS export saved as CSV) into an OSCAL Plan of Action and Milestones, checked against NIST's official schema.</p>
+    <p class="lede real-data"><strong>Working with real system data?</strong> <a href="https://github.com/djctwo/oscal-workbench" target="_blank" rel="noopener noreferrer">Download the file from GitHub</a> and open it on a computer approved for that data.</p>
+
+    <div class="card" id="card-load">
+      <div class="card-head"><span class="step">1</span><h2>Load the spreadsheet</h2><span class="hint">CSV · in Excel use File → Save As → CSV UTF-8</span></div>
+      <div class="card-body">
+        <div class="drop" id="drop">
+          <p><strong>Drop a .csv file here</strong></p>
+          <p class="row" style="justify-content:center">
+            <input type="file" id="csv-input" class="picker" accept=".csv,.txt,text/csv" aria-describedby="file-meta">
+            <label class="btn" for="csv-input">Choose file…</label>
+            <span class="muted">or</span>
+            <button class="linklike" id="use-sample">try the built-in sample (fake data)</button>
+          </p>
+        </div>
+        <div class="file-meta" id="file-meta" role="status"></div>
+      </div>
+    </div>
+
+    <div class="card disabled" id="card-map" inert>
+      <div class="card-head"><span class="step">2</span><h2>Check the column matches</h2><span class="hint">Matched automatically from the column names, change any that are wrong</span></div>
+      <div class="card-body" style="padding:0">
+        <div class="table-wrap" style="border:0;max-height:none">
+          <table><thead><tr><th style="width:30%">OSCAL needs</th><th style="width:35%">Your column</th><th>First value found</th></tr></thead>
+          <tbody id="map-body"></tbody></table>
+        </div>
+        <div class="unused" id="unused" hidden>Columns with no match: <strong id="unused-names"></strong>
+          <label><input type="checkbox" id="keep-extras" checked> Keep them in the file as extra properties</label></div>
+      </div>
+    </div>
+
+    <div class="card disabled" id="card-meta" inert>
+      <div class="card-head"><span class="step">3</span><h2>System details</h2><span class="hint">Add the system ID if you can: NIST expects one. The rest is optional.</span></div>
+      <div class="card-body">
+        <div class="form-grid">
+          <div class="field"><label for="m-system">System name</label><input id="m-system"></div>
+          <div class="field"><label for="m-sysid">System ID (e.g. eMASS ID)</label><input id="m-sysid"></div>
+          <div class="field"><label for="m-org">Organization</label><input id="m-org"></div>
+          <div class="field"><label for="m-title">Document title</label><input id="m-title" placeholder="defaults to “&lt;system&gt; POA&amp;M”"></div>
+          <div class="field"><label for="m-version">Document version</label><input id="m-version" placeholder="1.0"></div>
+          <div class="field"><label for="m-marking">Marking</label><input id="m-marking"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card disabled" id="card-out" inert>
+      <div class="card-head"><span class="step">4</span><h2>Generate OSCAL</h2></div>
+      <div class="card-body">
+        <div class="row"><button class="btn primary" id="generate">Generate and validate</button></div>
+        <p class="sr-only" id="announce" role="status"></p>
+        <div id="result" hidden style="margin-top:14px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-view" role="tabpanel" aria-labelledby="tab-view" hidden>
+    <p class="lede">Open any OSCAL POA&amp;M (JSON). It's checked against the NIST schema and shown as a table.</p>
+    <div class="card">
+      <div class="card-body">
+        <div class="row">
+          <input type="file" id="json-input" class="picker" accept=".json,application/json">
+          <label class="btn" for="json-input">Open OSCAL JSON…</label>
+          <span class="muted" id="view-source"></span>
+        </div>
+      </div>
+    </div>
+    <div id="viewer"></div>
+  </section>
+</main>
+<footer>Runs entirely in your browser. Files you open are never uploaded anywhere. OSCAL is a NIST standard; this tool is not affiliated with NIST. Made by Douglas Cleary. <a href="https://github.com/djctwo/oscal-workbench" target="_blank" rel="noopener noreferrer">Source on GitHub</a>, Apache-2.0.</footer>
+
+<script id="sample-csv" type="text/plain">/*@@SAMPLE@@*/</script>
+<script>
+"use strict";
+(function () {
+/*@@VALIDATOR@@*/
+/*@@CORE@@*/
+/*@@UI@@*/
+})();
+</script>
+</body>
+</html>

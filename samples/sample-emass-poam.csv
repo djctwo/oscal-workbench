@@ -1,0 +1,16 @@
+"Plan of Action and Milestones (POA&M)",,,,,,,,,,,,,,,,,
+"System Name: SAMPLE FAKE SYSTEM — synthetic data, not a real system",,,,,,,,,,,,,,,,,
+"eMASS System ID: 99999",,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+"POA&M Item ID","Control Vulnerability Description","Security Control Number (NC/NA controls only)","Office/Org","Security Checks","Resources Required","Scheduled Completion Date","Milestone with Completion Dates","Milestone Changes","Source Identifying Vulnerability","Status","Comments","Raw Severity","Devices Affected","Mitigations (in-house and in conjunction with the CSSP)","Severity","Likelihood","Impact"
+"1001","Operating system patches older than 30 days on two application servers.","SI-2","Example Org / ISSO","Plugin 12345; Plugin 23456","Admin labor 8 hrs","12/31/2026","Milestone 1: Test patches in staging. Completion Date: 11/15/2026
+Milestone 2: Deploy to production. Completion Date: 12/31/2026","","ACAS scan 2026-10-01","Ongoing","Change request submitted.","CAT II","APP01, APP02","Servers sit behind the enclave firewall; no internet exposure.","Moderate","Moderate","Moderate"
+"1002","Shared administrator account used on the database tier.","AC-2(1), IA-2","Example Org / DBA","V-220000","None","2027-01-31","Milestone 1: Create named admin accounts - 2026-12-01
+Milestone 2: Disable shared account - 2027-01-31","","Annual security control assessment","Not Started","","CAT I","DB01","Shared account password rotated monthly and vaulted.","High","Moderate","High"
+"1003","Audit logs not forwarded to the central collector.","AU-6 ; AU-12","Example Org / SysAdmin","","SIEM license","15-Mar-2027","Configure forwarding on all hosts by 15-Mar-2027","Extended once: collector migration","STIG review (Evaluate-STIG)","Ongoing","","CAT II","All hosts","Local logs retained 90 days.","Moderate","Low","Moderate"
+"1004","Banner text missing on network switches.","AC-8","Example Org / Network","V-220001","","10/01/2026","","","STIG review","Completed","Closed after re-scan.","CAT III","SW01-SW04","","Low","Low","Low"
+"1005","Backup restoration has not been tested this year.","CP-4, CP-9","Example Org / ISSO","","4 hrs downtime window","TBD","Milestone 1: Schedule restore test","","Self-assessment","Risk Accepted","AO accepted risk until next assessment.","","File server","Backups verified by checksum weekly.","Low","Low","Moderate"
+"1006","Legacy application requires TLS 1.0.","SC-8(1)","Example Org / App Owner","Plugin 34567","Vendor upgrade","06/30/2027","Milestone 1: Vendor patch available - Mar 1, 2027
+Milestone 2: Upgrade complete - Jun 30, 2027","","ACAS scan","Ongoing","","CAT II","APP03","Application restricted to internal VLAN.","Moderate","Low","Moderate"
+,,,,,,,,,,,,,,,,,
+"1007","","CM-6","Example Org","","","","","","","Ongoing","Row intentionally missing a description (tests the warning).","","","","","",""

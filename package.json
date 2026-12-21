@@ -1,0 +1,19 @@
+{
+  "name": "oscal-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline, single-file tool that converts spreadsheet POA&Ms into validated OSCAL.",
+  "license": "Apache-2.0",
+  "author": "Douglas Cleary",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  }
+}
