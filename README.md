@@ -6,6 +6,8 @@ official JSON schema. Then open any OSCAL POA&M and read it as a table.
 
 **[Try it in your browser](https://djctwo.github.io/oscal-workbench/)** with the built-in sample (fake data).
 
+![OSCAL Workbench: a spreadsheet POA&M converted and validated against the NIST schema (built-in fake sample)](docs/screenshot.png)
+
 **One HTML file. Works offline. Your files are never uploaded.** The page makes no network requests. A
 Content-Security-Policy backs that up by blocking fetches, images, outside scripts, forms and WebSockets. The only
 links that leave the page are the ones to this repository. The schema validator is compiled ahead of time, so the page needs no `eval`.
